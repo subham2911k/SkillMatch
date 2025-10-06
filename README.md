@@ -23,7 +23,7 @@ It helps recruiters quickly evaluate resumes while guiding job seekers on how to
 
 ## 🛠️ Setup
 ```bash
-git clone https://github.com/<your-username>/SkillMatch.git
+git clone https://github.com/subham2911k/SkillMatch.git
 cd SkillMatch/backend
 python -m venv venv
 source venv/bin/activate
